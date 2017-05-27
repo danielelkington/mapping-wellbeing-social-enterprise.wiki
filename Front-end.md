@@ -11,7 +11,7 @@ The basic flow of the app, at least initially, involves
 * The user is then shown a map with places from this participant's story shown on it
 * On selecting a place, media associated with this place (such as photos or audio) is displayed
 
-To improve the application's performance, selecting a social enterprise for the first time will download data associated with the enterprise will be downloaded to the user's device, and store it in a local [SQLite](https://www.sqlite.org) database with a schema similar to the [one in the backend](Database). Similarly, media will be stored in a filesystem on the device in a similar way to the [Cloud storage](Cloud Storage) in the backend.
+To improve the application's performance, selecting a social enterprise for the first time will download data associated with the enterprise will be downloaded to the user's device, and store it in a local [SQLite](https://www.sqlite.org) database with a schema similar to the [one in the backend](Database). Similarly, media will be stored in a filesystem on the device in a similar way to the [[Cloud storage]] in the backend.
 
 ## Classes
 Classes will be divided into the following categories:
