@@ -1,4 +1,4 @@
-A MySQL database in the Cloud will store the app's structured data in a relational manner.
+A SQL Azure database in the Cloud will store the app's structured data in a relational manner.
 
 [[Resources/database-diagram.jpg]]
 
