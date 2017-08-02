@@ -1,5 +1,5 @@
 # High-level Summary
-The Mapping Wellbeing for Social Enterprise app will be a **multi-tiered** application, with **Android and iOS** mobile app front-ends written in a single codebase using NativeScript, **API endpoints** in a back-end cloud service that the mobile apps communicate with, a **MySQL Database** in the cloud to store structured data, complemented by **Cloud Storage** buckets to store unstructured data.
+The Mapping Wellbeing for Social Enterprise app will be a **multi-tiered** application, with **Android and iOS** mobile app front-ends written in a single codebase using NativeScript, **API endpoints** in a back-end cloud service that the mobile apps communicate with, a **SQL Azure Database** in the cloud to store structured data, complemented by **Cloud Storage** buckets to store unstructured data.
 
 [[/Resources/high-level-architecture.png]]
 
@@ -13,7 +13,7 @@ Data associated with the app can be categorised as either _structured_ or _unstr
 * Place details
 * Media meta-data
 
-This will be stored in a [MySQL Database](Database), in the Cloud.
+This will be stored in a [SQL Azure Database](Database), in the Cloud.
 
 Unstructured data includes binary files such as images, videos, and audio. This will be stored in a [[Cloud Storage]] service. Files placed in here will be accessible through simple URLs, which will be stored in the SQL Database.
 
