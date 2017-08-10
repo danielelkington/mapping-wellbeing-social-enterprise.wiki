@@ -1,6 +1,6 @@
-`/*
-    Here explain in detail what the function will do. 
-*/
+`/*`
+    `Here explain in detail what the function will do.` 
+`*/`
 
 // Notice the capital letter for at the start of the method name. 
 public static int MinFunction(int n1, int n2) {
