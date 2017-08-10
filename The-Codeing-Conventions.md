@@ -12,11 +12,9 @@
    `// All others variables will be thisSortOfCase. `   
    `int total = n1 + n2;    `
    
-   `if (n1 > n2)`
-       
-     ` _minVaule = n2;`
+   `if (n1 > n2)`       
+     `_minVaule = n2;`
    `else`
      ` _minVaule = n1;`
-
   ` return _minVaule; `
 `}`
