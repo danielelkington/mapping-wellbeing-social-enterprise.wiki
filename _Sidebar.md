@@ -8,7 +8,7 @@
    * [[Front-end]]
 - [[Development]]
    * [[Coding Conventions]]
-   * [[Unit Testing Approach]]
+   * [[Unit Testing]]
 - [[Deployment]]
    * [[Azure Setup]]
    * [[Back-end Deployment]]
