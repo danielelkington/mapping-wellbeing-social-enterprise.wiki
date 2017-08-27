@@ -8,7 +8,7 @@ An Azure subscription should be setup, and resources should be created for an Az
 A connection should be made to the database, and the DDL setup script to setup tables should be run as described [here](Database-Setup).
 
 ## 3. [[Deploy Web Services]]
-ASP.net web services should be configured and deployed to Azure using Visual Studio as described [here](Deploy Web Services).
+ASP.net web services should be configured and deployed to Azure using Visual Studio as described [here](Deploy-Web-Services).
 
 # Deploy Front-end
 ## 4. [Install Nativescript](http://docs.nativescript.org/start/quick-setup)
