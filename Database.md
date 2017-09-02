@@ -13,6 +13,9 @@ Represents a participant at an enterprise whose story has been included in the a
 ### Place
 Represents a physical place that is part of a participant's story. The SequenceNumber attribute allows a participant's places to be organised into a sequence.
 
+### PathPoint
+Represents a coordinate point in a path taken to move through a participant's story. By joining up all path points for a participant by sequence number, one can trace their story.
+
 ### MediaItem
 Represents a media item available at a place. Storing this as a separate table will allow multiple images, audio and snippets to potentially be tied to a place in the future. This table only stores image metadata, and includes a URL reference to the actual binary data which is stored in [[Cloud Storage]].
 
