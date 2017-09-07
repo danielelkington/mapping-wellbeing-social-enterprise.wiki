@@ -29,4 +29,28 @@ Insert Into Participant(EnterpriseId, Name, Bio)
     Values ((select Id from Enterprise where Name = 'Enterprise Name'), 'John Smith', 'John is a man with a story.'); 
 ```
 ### Adding a new Place. 
-
+A place is a chapter in the participants journey. Place is strongly associated with a location that the application will identify. 
+* __ParticipantId__: Use a select statement to find the Participant ID that the place is from. 
+* __SequenceNumber__: The chapter number. Its important that you don't make the sequence incorrect or the Path Points will be incorrect too. 
+* __Name__: The Chapter title. 
+* __Latitude__: The exact latitude value of the location. 
+* __Longitude__: The exact longitude value of the location. 
+* __Description__: A detailed explanation of the participants journey at the given point.  
+```
+Insert Into Place (ParticipantId, SequenceNumber, Name, Latitude, Longitude, Description)
+    Values((select Id from Participant where Name = 'John Smith'),  1, 'Johns visits a friend', -10.1234, 140.5678, 'Some stuff happens. Then some more stuff. Which leads to this happening.');
+```
+### Adding a new Pathpoint. 
+A pathpoint is a line between two given locations. A pathpoint exists so the user can walk from location to another as they go on a journey with the application and hearing the participants story. 
+* __ParticipantId__: Use a select statement to find the Participant ID that the place is from. 
+* __SequenceNumber__: The chapter number. Its important that you don't make the sequence incorrect or the Path Points will be incorrect. 
+* __Latitude__: Use a select statement to find the Latitude that the point is from. 
+* __Longitude__: Use a select statement to find the Longitude that the point is from. 
+```
+Insert Into PathPoint(ParticipantId, SequenceNumber, Latitude, Longitude)	
+    Values ((select Id from ParticipantId where Name = 'John Smith'), 1, (Select Latitude From Place Where ParticipantId = 'John Smith' and SequenceNumber = 1), (Select Longitude From Place Where ParticipantId = 'John Smith' and SequenceNumber = 1));
+```
+### Adding a new MediaItem. 
+TODO.
+### Adding a new MediaItemType.
+TODO.
