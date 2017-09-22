@@ -43,13 +43,12 @@ Data fields that can be added:
 * __Place__ 
 * __PathPoint__ 
 * __MediaItem__ 
-* __MediaItemType__
  
 ### Adding a new Enterprise. 
 An enterprise represents a complete social enterprise at a location to facilitate social work to help people in need. An enterprise can have many participants. Each enterprise has five values to input.
 * __Name__: The Name of the enterprise which could include the regional area in which the enterprise is located. 
 * __Password__: For privacy some enterprises will be password protected. If a password is not relevant to the enterprise then ignore this value.
-* __CoverImageURL__: A URL link to an image where an appropriate cover image will be located.
+* __CoverImageURL__: A URL link to an image where an appropriate cover image will be located - probably from Azure Blob storage.
 * __CoverImageFilename__:  An appropriate filename for the cover image that will be used to save it to the device.
 * __ModifiedUTC__: Just use GETUTCDATE()    
 ```
@@ -88,6 +87,13 @@ Insert Into PathPoint(ParticipantId, SequenceNumber, Latitude, Longitude)
     Values ((select Id from ParticipantId where Name = 'John Smith'), 1, -10.2121, 140.2311);
 ```
 ### Adding a new MediaItem. 
-TODO.
-### Adding a new MediaItemType.
-TODO.
+A MediaItem is an image, video, or audio item at a place.
+* __PlaceId__: Use a select statement to find the Place ID that the media item is at. 
+* __MediaItemTypeId__: Use a select statement to get the correct MediaItemType representing Image, Video or Audio.
+* __Name__: A very small name displayed below the media item to help the user navigate to it.
+* __Filename__: An appropriate filename for the media item that will be used to save it to the device.
+* __URL__: A URL link to the media item - probably from Azure Blob storage.
+```
+insert into MediaItem(PlaceId, MediaItemTypeId, Name, Filename, URL)
+	values ((select Id from Place where SequenceNumber = 1 and Name = 'John visits a friend'), (select Id from MediaItemType where Name = 'Image'), 'House', 'f0103c37-5ae9-4d43-bf66-4c07d751214e.png', 'https://backontrack.blob.core.windows.net/blobs/f0103c37-5ae9-4d43-bf66-4c07d751214e.png');
+```
