@@ -5,7 +5,7 @@ Sign into your Azure portal and select from the sidebar Resource groups.
 
 [[/Resources/fe_1.png]]
 
-Select the recourse group that matches your application name.
+Select the resource group that matches your application name.
 
 [[/Resources/fe_2.png]]
 
