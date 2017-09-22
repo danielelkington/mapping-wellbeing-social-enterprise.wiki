@@ -26,7 +26,7 @@ In the source code under Frontend/app/pages/enterprises/config.ts paste the URL 
 
 ## 3. Obtain MapBox API Key
 
-Go to (mapbox.com)[https://www.mapbox.com] and either create a new account or sign into an existing one.
+Go to [mapbox.com](https://www.mapbox.com) and either create a new account or sign into an existing one.
 
 [[/Resources/fe_7.png]]
 
