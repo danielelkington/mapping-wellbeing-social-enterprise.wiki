@@ -1,5 +1,42 @@
 At the time of writing, the only way for an administrator to add or update _Back on Track_ enterprise detail is by directly adding or changing data in the database using SQL scripts, and by adding and deleting media items using through the Azure portal.
 
+## Adding media items using the Azure Portal
+Media, including the icon or cover image for each enterprise, and the photos, videos and audio items at each place, can be added to Azure Blob Storage using the Azure Portal. It is strongly recommended that before uploading media you rename it to include a GUID in its name generating a unique GUID using whatever method is suitable (e.g. using a site such as [this](https://www.guidgenerator.com/online-guid-generator.aspx)). This will prevent people being able to guess the URL of your media and bypassing the API security.
+
+Once media has been prepared, log onto the Azure portal at [portal.azure.com](portal.azure.com).
+Sign into your Azure portal and select from the sidebar Resource groups.
+
+[[/Resources/fe_1.png]]
+
+Select the resource group that matches your application name.
+
+[[/Resources/fe_2.png]]
+
+Select the item that is of type: Storage account. 
+
+[[/Resources/adding_enterprise_detail01.png]]
+
+From here you will be presented with an interface similar to the following:
+
+[[/Resources/adding_enterprise_detail02.png]]
+
+Azure allows binary media files - blobs - to be organised into containers, which are a bit like folders. The simplest way to organise media for Back on Track is to create a single Container called 'blobs', and to put all media into that folder. A Container can be easily created by clicking the *+ Container* button and following the prompts. Once the container has been created, one can click on it to open it, and view the files currently stored in it.
+
+[[/Resources/adding_enterprise_detail03.png]]
+
+From here one can view and delete existing media items, and also upload new ones. Click the "Upload" button, and follow the prompts to upload media items to the blob container.
+
+[[/Resources/adding_enterprise_detail03.png]]
+[[/Resources/adding_enterprise_detail04.png]]
+
+After uploading a media item, select it to view and copy its URL.
+
+[[/Resources/adding_enterprise_detail05.png]]
+
+## Adding data using SQL Scripts
+
+SQL scripts can be created to add the structured data for an enterprise. After connecting to the database using steps 1-4 as described [here](Database-Setup), one can run scripts similar to [the sample one in the code repository](https://github.com/danielelkington/mapping-wellbeing-social-enterprise/blob/master/Database/insert_reference_data.sql). A detailed description of how to add data to each table follows.
+
 Data fields that can be added: 
 * __Enterprise__ 
 * __Participant__ 
