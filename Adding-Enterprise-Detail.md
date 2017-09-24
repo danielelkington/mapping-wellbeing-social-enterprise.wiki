@@ -33,6 +33,8 @@ After uploading a media item, select it to view and copy its URL.
 
 [[/Resources/adding_enterprise_detail05.png]]
 
+Note: when uploading an image of a particular orientation, make sure that the image itself is actually rotated, and that you are not simply modifying the EXIF data. In the past, images have appeared with the wrong orientation on Android devices - see [this bug](https://tree.taiga.io/project/danielelkington-mapping-wellbeing-for-social-enterprises/task/227).
+
 ## Adding data using SQL Scripts
 
 SQL scripts can be created to add the structured data for an enterprise. After connecting to the database using steps 1-4 as described [here](Database-Setup), one can run scripts similar to [the sample one in the code repository](https://github.com/danielelkington/mapping-wellbeing-social-enterprise/blob/master/Database/insert_reference_data.sql). A detailed description of how to add data to each table follows.
