@@ -30,11 +30,10 @@ Server: Create a new server with details as follows:
 
 [[/Resources/sup_4.png]]
 
-* Want to use SQL elastic pool?: Not now
-* Pricing tier: Select “Basic” with 2GB storage, or for a production environment potentially a higher tier.
-
 [[/Resources/sup_5.png]]
 
+* Want to use SQL elastic pool?: Not now
+* Pricing tier: Select “Basic” with 2GB storage, or for a production environment potentially a higher tier.
 * Leave Collation as it is.
 
 5. Click “Create”
