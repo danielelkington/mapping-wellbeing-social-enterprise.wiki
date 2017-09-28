@@ -15,7 +15,7 @@ ASP.net web services should be configured and deployed to Azure using Visual Stu
 The NativeScript CLI and its dependencies should be setup so that the app can be built for iOS and Android as described [here](http://docs.nativescript.org/start/quick-setup). If intending to build for iOS these steps will need to be followed on a Mac.
 
 ## 5. [[Configure Front-end]]
-The backend API URL and a MapBox Token need to be configured in the front-end code as described [here](Configure Front-end).
+The backend API URL and a MapBox Token need to be configured in the front-end code as described [here](Configure-Front-end).
 
 ## 6. [[Build and deploy iOS app]]
 Using NativeScript the app can be built for iOS, and it can then be uploaded to iTunes Connect and ultimately the App Store using the steps described [here](Build-and-deploy-iOS-app).
