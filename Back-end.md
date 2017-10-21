@@ -14,6 +14,6 @@ This GET-request method takes two parameters - The Id of an enterprise to fetch,
 
 # Object structure
 Given the simplicity of the back-end at this stage, only a few classes have been needed. Classes needed include
-* DataAccess classes: These will contain embedded SQL, will connect to the database, and retrieve requested information
-* API classes: These will define the API calls, and make the relevant calls to the DataAccess classes
+* DataAccess classes: These are Entity Framework object, which represent rows of data in the database
+* API classes: These will define the API calls, and make the relevant EntityFramework calls to the database
 * Data Transfer Objects: These will represent business entities such as Enterprises, Participants, and Places, and will be serialised into JSON so that data can be transmitted to the client.
