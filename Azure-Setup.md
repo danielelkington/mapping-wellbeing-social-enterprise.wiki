@@ -4,7 +4,7 @@ Before following these steps, a Microsoft Azure account should be setup and a su
 
 Once a valid subscription has been added (which could initially be a free trial subscription), the following steps should be followed to setup the necessary resources.
 ## Database
-1. Sign into the [Azure portal](portal.azure.com)
+1. Sign into the [Azure portal](http://portal.azure.com)
 2. From the menu on the left, select “SQL databases”
 
 [[/Resources/sup_1.png]] 
